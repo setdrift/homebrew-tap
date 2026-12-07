@@ -5,13 +5,13 @@
 class Setdrift < Formula
   desc "Export a Kubernetes cluster as a Git-ready Kustomize repository"
   homepage "https://setdrift.io"
-  version "0.3.1"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.3.1/setdrift_0.3.1_darwin_amd64.tar.gz"
-      sha256 "fab21b50927fd5bc0447999787ce35f3e0e80a5cdae454e84cdbe1edeb9ab3f4"
+      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.4.0/setdrift_0.4.0_darwin_amd64.tar.gz"
+      sha256 "075354e03a1b75c3f854f38006a7ddfae4ccffc617c371de299eb823bc96d786"
 
       define_method(:install) do
         bin.install "setdrift"
@@ -19,8 +19,8 @@ class Setdrift < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.3.1/setdrift_0.3.1_darwin_arm64.tar.gz"
-      sha256 "bb60215e2e357d9997f57eca7fe04b26282244038dee43e17265adf5c3cdf3bf"
+      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.4.0/setdrift_0.4.0_darwin_arm64.tar.gz"
+      sha256 "7a992ad65028efff776fe9ade44f44f8ac11f66fd720ed3cbb96fc44da8682c7"
 
       define_method(:install) do
         bin.install "setdrift"
@@ -31,16 +31,16 @@ class Setdrift < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.3.1/setdrift_0.3.1_linux_amd64.tar.gz"
-      sha256 "7072bc5b1cdfb5bbff73e84fec05f2b87b99c7276c54160d7a0782f1c988f33f"
+      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.4.0/setdrift_0.4.0_linux_amd64.tar.gz"
+      sha256 "f4ca3a1c3108f6a0e26ca35ff0586ed78ee5e35e8357495df8c49c8aef324b65"
       define_method(:install) do
         bin.install "setdrift"
         generate_completions_from_executable(bin/"setdrift", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.3.1/setdrift_0.3.1_linux_arm64.tar.gz"
-      sha256 "b80d2f4d64aa0e97dc062eaac7e6df32d9d645fd37f9c2dc82ccebc35465206b"
+      url "https://github.com/setdrift/setdrift-engine/releases/download/v0.4.0/setdrift_0.4.0_linux_arm64.tar.gz"
+      sha256 "316068fe61afac58ebcdce3f4317f738e2bf9c9307bdaaca7bbd7dc31002ccb7"
       define_method(:install) do
         bin.install "setdrift"
         generate_completions_from_executable(bin/"setdrift", "completion")
